@@ -1,10 +1,9 @@
 use std::collections::HashMap;
-use std::io;
 
-pub fn sol() -> (i32, i32){
+pub fn sol(input: &str) -> (i32, i32){
     let mut nums = HashMap::new();
-    for line in io::stdin().lines() {
-        let Ok(num) = line.unwrap().parse::<i32>() else { break };
+    for line in input.lines() {
+        let Ok(num) = line.parse::<i32>() else { break };
         *nums.entry(num).or_insert(0) += 1;
     }
     let mut keys: Vec<&i32> = nums.keys().collect();
