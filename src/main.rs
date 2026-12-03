@@ -1,9 +1,12 @@
 mod day01;
 mod day02;
+mod day03;
 
 fn main() {
-    let day1 = &std::fs::read_to_string("dat/day01.txt").unwrap();
-    println!("Day 01: {:?}", day01::sol(day1));
-    let day2 = &std::fs::read_to_string("dat/day02.txt").unwrap();
-    println!("Day 02: {:?}", day02::sol(day2));
+    let input = &std::fs::read_to_string("dat/day01.txt").unwrap();
+    println!("Day 01: {:?}", day01::sol(input));
+    let input = &std::fs::read_to_string("dat/day02.txt").unwrap();
+    println!("Day 02: {:?}", day02::sol(input));
+    let input = &std::fs::read_to_string("dat/day03.txt").unwrap();
+    println!("Day 03: {:?}", day03::sol(input));
 }
